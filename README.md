@@ -4,13 +4,12 @@
 
 **유저가 만든 비공식 모드이며, 기린월드 운영진이 만들거나 배포하는 것이 아닙니다.**
 
-## 설치 (윈도우)
+## 설치
 
-1. 기린월드 필수 모드를 먼저 설치합니다.
-2. [Baekseo1gi-GiraffePrice-Installer.exe](https://github.com/KR-KEFLA/giraffe-price/releases/latest/download/Baekseo1gi-GiraffePrice-Installer.exe)를 내려받아 실행합니다.
-3. "Windows의 PC 보호" 창이 나오면 `추가 정보` → `실행`을 누릅니다. 서명이 없는 파일이라 나오는 안내입니다.
-
-직접 넣으려면 [릴리스](https://github.com/KR-KEFLA/giraffe-price/releases/latest)의 `.jar` 파일을 기린월드 폴더의 `mods`에 넣으세요.
+1. 기린월드를 먼저 설치하고, 게임이 켜져 있으면 끕니다.
+2. [릴리스](https://github.com/KR-KEFLA/giraffe-price/releases/latest)에서 `Baekseo1gi-giraffe-price-*.jar`를 받습니다.
+3. 마인크래프트 런처의 `설치 설정`에서 기린월드의 폴더 아이콘을 누르고 `mods` 폴더로 들어갑니다. `giraffe-clientinfo`로 시작하는 파일이 있으면 맞는 폴더입니다.
+4. 받은 jar 파일을 압축 풀지 않고 그대로 넣은 뒤 기린월드를 실행합니다.
 
 ## 하는 일
 
